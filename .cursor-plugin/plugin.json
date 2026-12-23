@@ -1,0 +1,21 @@
+{
+  "name": "hysuite",
+  "displayName": "HYSUITE",
+  "version": "1.0.0",
+  "description": "Prospects, conversations, rendez-vous, catalogue, visites virtuelles et envois WhatsApp Cloud par template depuis votre compte HYSUITE.",
+  "author": {
+    "name": "DEVSTUDIOS GROUP"
+  },
+  "homepage": "https://hysuite.net/legal/documentation-mcp.html",
+  "repository": "https://github.com/Devstudios-Group/hysuite-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "crm",
+    "prospects",
+    "whatsapp",
+    "immobilier",
+    "rendez-vous",
+    "visite-virtuelle"
+  ]
+}
